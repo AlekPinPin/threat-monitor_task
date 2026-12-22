@@ -1,0 +1,62 @@
+[
+  {
+    "source": "Suricata",
+    "indicator": "192.168.1.10",
+    "score": 33
+  },
+  {
+    "source": "Suricata",
+    "indicator": "192.168.1.11",
+    "score": 24
+  },
+  {
+    "source": "Suricata",
+    "indicator": "192.168.1.12",
+    "score": 16
+  },
+  {
+    "source": "Suricata",
+    "indicator": "192.168.1.13",
+    "score": 15
+  },
+  {
+    "source": "Suricata",
+    "indicator": "192.168.1.14",
+    "score": 13
+  },
+  {
+    "source": "Suricata",
+    "indicator": "192.168.1.20",
+    "score": 11
+  },
+  {
+    "source": "Suricata",
+    "indicator": "192.168.1.21",
+    "score": 8
+  },
+  {
+    "source": "Suricata",
+    "indicator": "192.168.1.22",
+    "score": 4
+  },
+  {
+    "source": "Suricata",
+    "indicator": "192.168.1.23",
+    "score": 6
+  },
+  {
+    "source": "Suricata",
+    "indicator": "192.168.1.30",
+    "score": 8
+  },
+  {
+    "source": "Suricata",
+    "indicator": "192.168.1.31",
+    "score": 5
+  },
+  {
+    "source": "Vulners ",
+    "indicator": "CVE-2021-44228",
+    "score": 10.0
+  }
+]
